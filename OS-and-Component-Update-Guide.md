@@ -64,12 +64,12 @@ Reboot the system to apply updates
 
 # Update Best Practices
 
-Use the DGX Dashboard: Always prefer the DGX Dashboard for system updates to ensure compatibility and optimal performance
+**Use the DGX Dashboard:** Always prefer the DGX Dashboard for system updates to ensure compatibility and optimal performance
 
-Regular updates: Check for updates regularly, especially security patches
+**Regular updates:** Check for updates regularly, especially security patches
 
-Backup before major updates: Always backup critical data before major system changes
+**Backup before major updates:** Always backup critical data before major system changes
 
-Stable power: Ensure your system has a stable power supply during updates
+**Stable power:** Ensure your system has a stable power supply during updates
 
-Maintenance windows: Schedule updates during planned maintenance windows when possible
+**Maintenance windows:** Schedule updates during planned maintenance windows when possible
