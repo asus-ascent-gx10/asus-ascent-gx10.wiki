@@ -62,7 +62,8 @@ Refresh the firmware metadata and upgrade all firmware components
 
 Reboot the system to apply updates
 
-****# Update Best Practices****
+# Update Best Practices
+
 Use the DGX Dashboard: Always prefer the DGX Dashboard for system updates to ensure compatibility and optimal performance
 
 Regular updates: Check for updates regularly, especially security patches
