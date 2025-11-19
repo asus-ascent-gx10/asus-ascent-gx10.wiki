@@ -38,16 +38,22 @@ Note: While manual updates using standard Ubuntu package management commands wil
 
 For advanced users or when the DGX Dashboard is not available, you can perform system updates manually using the following steps:
 
-Open a remote or local terminal on the DGX Spark device.
+1. Open a remote or local terminal on the DGX Spark device.
 
-Run the following commands:
----------------------------
+2. Run the following commands:
+
+--------------------------------------------------------------------------
 sudo apt update
+
 sudo apt dist-upgrade
+
 sudo fwupdmgr refresh
+
 sudo fwupdmgr upgrade
+
 sudo reboot
---------------------------
+
+--------------------------------------------------------------------------
 These commands will:
 
 Update the package lists and upgrade all installed packages (including OS components and drivers)
