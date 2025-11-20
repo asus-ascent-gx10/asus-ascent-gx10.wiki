@@ -1,13 +1,13 @@
-This section provides guidance for updating the operating system, software components, and firmware on your DGX Spark. The DGX Spark runs on NVIDIA DGX OS, which is an Ubuntu-based Linux distribution optimized for AI workloads.
+This section provides guidance for updating the operating system, software components, and firmware on your ASUS Ascent GX10. The ASUS Ascent GX10 runs on NVIDIA DGX OS, which is an Ubuntu-based Linux distribution optimized for AI workloads.
 
 **Note:**
-**Founders Edition Only:** The update information in this guide applies only to the DGX Spark Founders Edition. Devices from other manufacturers may have different update procedures.
+**Founders Edition Only:** The update information in this guide applies only to the ASUS Ascent GX10 Founders Edition. Devices from other manufacturers may have different update procedures.
 
 # Update Methods
 We strongly recommend using the DGX Dashboard for all system updates on your |spark|. The dashboard ensures your system stays up to date with the latest NVIDIA-optimized components and configurations. While standard Ubuntu package management methods will work, the dashboard provides the most reliable and tested update path for your DGX system.
 
 # Using DGX Dashboard for Updates
-The DGX Dashboard is the primary and recommended way to perform system updates on your DGX Spark. It provides a centralized interface for:
+The DGX Dashboard is the primary and recommended way to perform system updates on your ASUS Ascent GX10. It provides a centralized interface for:
 
 Viewing available system updates
 
