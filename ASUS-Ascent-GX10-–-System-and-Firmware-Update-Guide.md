@@ -10,15 +10,15 @@ While standard Ubuntu package management tools are supported, the DGX Dashboard 
 # Using DGX Dashboard for Updates
 The DGX Dashboard serves as the primary interface for managing system updates on the ASUS Ascent GX10. Through the dashboard, users can:
 
-View available system updates
+* View available system updates
 
-Install security patches and OS updates
+* Install security patches and OS updates
 
-Manage NVIDIA driver updates
+* Manage NVIDIA driver updates
 
-Manage firmware updates
+* Manage firmware updates
 
-Monitor update status and progress
+* Monitor update status and progress
 
 For detailed steps on accessing and using the DGX Dashboard, refer to the DGX Dashboard User Guide.
 
