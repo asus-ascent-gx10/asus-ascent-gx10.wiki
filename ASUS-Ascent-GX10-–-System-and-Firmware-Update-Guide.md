@@ -1,4 +1,4 @@
-This section provides instructions for updating the operating system, software components, and firmware on the ASUS Ascent GX10. The ASUS Ascent GX10 is powered by NVIDIA DGX OS, an Ubuntu-based Linux distribution optimized for AI workloads.
+****This section provides instructions for updating the operating system, software components, and firmware on the ASUS Ascent GX10. The ASUS Ascent GX10 is powered by NVIDIA DGX OS, an Ubuntu-based Linux distribution optimized for AI workloads.
 
 **Note:**
 **Founders Edition Only:** The update procedures described in this guide apply exclusively to the ASUS Ascent GX10 Founders Edition. Devices manufactured by other vendors may follow different update processes.
