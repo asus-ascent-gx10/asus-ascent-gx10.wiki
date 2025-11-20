@@ -38,7 +38,7 @@ Note: While manual updates using standard Ubuntu package management commands wil
 
 For advanced users or when the DGX Dashboard is not available, you can perform system updates manually using the following steps:
 
-1. Open a remote or local terminal on the DGX Spark device.
+1. Open a remote or local terminal on the ASUS Ascent GX10 device.
 
 2. Run the following commands:
 
