@@ -58,4 +58,4 @@ Before beginning the process, ensure you have the following:
 <img src="https://github.com/user-attachments/assets/0a317683-7ce4-429c-b217-58112ec4feeb" width="60%" />
 <img src="https://github.com/user-attachments/assets/17771b9a-0fbf-42b1-a25e-b4fdeb9213b2" width="60%" />
 
-4. Please following [Initial Setup](#initial-setup) to complete the process.
+4. Please following [Initial Setup](Getting-Started#initial-setup) to complete the process.
