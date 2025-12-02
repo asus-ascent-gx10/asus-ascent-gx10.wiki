@@ -93,9 +93,3 @@ After installation is finished, the system will **reboot automatically** and be 
 
 ## ✅ You’re All Set!
 Your ASUS Ascent GX10 is now configured and ready.
-
-## Additional Resources
-- This is based on [**DGX Spark User Guide**](https://docs.nvidia.com/dgx/dgx-spark/).
-- Visit the [**NVIDIA Spark Developer Portal**](https://build.nvidia.com/spark) for the latest guides, tutorials, and updates.  
-- Refer to the [**DGX Spark Release Notes**](https://docs.nvidia.com/dgx/dgx-spark/release-notes.html#spark-release-notes) for information about the latest software updates and features.
-- See [**Known Issues**](https://docs.nvidia.com/dgx/dgx-spark/known-issues.html#spark-known-issues) for troubleshooting common problems.
