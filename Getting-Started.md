@@ -2,7 +2,7 @@
 
 ## Initial Setup
 
-This guide walks you through setting up your **ASUS Ascent GX10** for the first time — either when you first unbox it or after reinstalling the operating system.
+This guide walks you through setting up your **ASUS Ascent GX10** for the first time - either when you first unbox it or after reinstalling the operating system.
 
 Before starting, make sure you have a **stable and fast Internet connection** (via Wi-Fi or Ethernet), as the setup process will download and install important updates.
 
