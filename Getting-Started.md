@@ -88,8 +88,3 @@ Once connected to the Internet, the system automatically downloads and installs 
 #### 8. Installation Complete  
 After installation is finished, the system will **reboot automatically** and be ready for normal use.
 <img alt="Software Installation 5" src="https://github.com/user-attachments/assets/e51d9ac7-57ed-4724-bac9-341e0d6ef43f" width="60%" />
-
----
-
-## ✅ You’re All Set!
-Your ASUS Ascent GX10 is now configured and ready.
