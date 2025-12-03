@@ -13,7 +13,7 @@ This topic provides a summary of known issues with ASUS Ascent GX10 systems.
 It has been identified that current ASUS Ascent GX10 units were deployed with a system image containing pre-generated SSH host keys. Consequently, all affected devices currently share identical cryptographic identities, posing a potential security risk (e.g., Man-in-the-Middle attacks).
 
 #### Remediation:
-To resolve this, administrators must purge the compromise keys and force the OpenSSH server to regenerate unique key pairs. Please execute the following command on all affected units:
+To resolve this, you could refer to [Reinstall NVIDIA DGX OS for the ASUS Ascent GX10](Reinstall-NVIDIA-DGX-OS-for-the-ASUS-Ascent-GX10#reinstall-nvidia-dgx-os-for-the-asus-ascent-gx10) to reinstall OS to get a completely new system or execute the following command on all affected units to purge the compromise keys and force the OpenSSH server to regenerate unique key pairs.
 
 ```bash
 sudo rm /etc/ssh/ssh_host_* && sudo dpkg-reconfigure openssh-server
