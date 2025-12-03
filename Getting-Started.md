@@ -70,7 +70,7 @@ The system will connect to Wi-Fi network you selected.
 
 <img alt="Joining Wi-Fi Network" src="https://github.com/user-attachments/assets/751ca191-7e7f-482a-aded-87ee9fe187b3" width="60%" />
 
-### 7. Software Download and Installation  
+#### 7. Software Download and Installation  
 Once connected to the Internet, the system automatically downloads and installs the **firmware** as well as **complete software image**.
 
 > [!IMPORTANT]  
@@ -85,7 +85,7 @@ Once connected to the Internet, the system automatically downloads and installs 
 <img alt="Software Installation 3" src="https://github.com/user-attachments/assets/d7c99d15-f696-4c6b-861a-2309b6d102ad" width="60%" />
 <img alt="Software Installation 4" src="https://github.com/user-attachments/assets/a3319e48-36cc-4016-8503-404cd307eb20" width="60%" />
 
-### 8. Installation Complete  
+#### 8. Installation Complete  
 After installation is finished, the system will **reboot automatically** and be ready for normal use.
 <img alt="Software Installation 5" src="https://github.com/user-attachments/assets/e51d9ac7-57ed-4724-bac9-341e0d6ef43f" width="60%" />
 
