@@ -1,6 +1,6 @@
-# Install NVIDIA DGX OS for the ASUS Ascent GX10 
+# Reinstall NVIDIA DGX OS for the ASUS Ascent GX10 
 
-This process for the ASUS Ascent GX10 allows you to install the operating system. This process is useful when dealing with system corruption, fatal configuration errors, or other issues that prevent normal system operation.
+This process for the ASUS Ascent GX10 allows you to reinstall the operating system. This process is useful when dealing with system corruption, fatal configuration errors, or other issues that prevent normal system operation.
 
 Before beginning the process, ensure you have the following:
 
